@@ -1,4 +1,5 @@
 package com.ahmed.smt550mapper;
+import android.content.SharedPreferences;
 import android.accessibilityservice.*;import android.graphics.Path;import android.view.*;import android.view.accessibility.AccessibilityEvent;
 public class GamepadAccessibilityService extends AccessibilityService{
  boolean on=true; public void onAccessibilityEvent(AccessibilityEvent e){} public void onInterrupt(){}
